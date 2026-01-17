@@ -3,12 +3,12 @@ import random
 import numpy as np
 from config import CITY_COUNT, DISTANCE_RANGE, ROOT_DIR
 
-def generate_complete_graph(num_cities: int = CITY_COUNT,
-                            distance_range: tuple[int, int] = DISTANCE_RANGE,
-                            seed: int | None = 42) -> np.ndarray:
-    """
-    Generate a symmetric complete distance matrix.
-    """
+def generate_complete_graph(
+        num_cities: int = CITY_COUNT,
+        distance_range: tuple[int, int] = DISTANCE_RANGE,
+        seed: int | None = 42
+) -> np.ndarray:
+
     if seed is not None:
         random.seed(seed)
         np.random.seed(seed)
