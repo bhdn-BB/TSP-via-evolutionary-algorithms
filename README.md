@@ -24,7 +24,7 @@ Key features of this implementation:
 
 ```bash
 git clone https://github.com/bhdn-BB/TSP-via-evolutionary-algorithms.git
-cd <repo-folder>
+cd TSP-via-evolutionary-algorithms
 ```
 
 ### 2. Create a Python virtual environment (optional but recommended)
