@@ -23,7 +23,7 @@ Key features of this implementation:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/bhdn-BB/TSP-via-evolutionary-algorithms.git
 cd <repo-folder>
 ```
 
